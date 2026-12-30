@@ -46,7 +46,7 @@ A web application that helps students stay updated with daily news and save usef
 
 **Tech Stack:** React.js, Spring Boot, MySQL
 
-[View Repository](https://github.com/vsk2004/Pocket-NewsPaper) | [Live Application](https://pocket-news-paper.vercel.app/)
+[View Repository](https://github.com/vsk2004/Pocket-NewsPaper) 
 
 #### 3. AdaptIQ – AI-Powered Interview Preparation Platform
 A group project designed to help candidates prepare for interviews through personalized practice and AI-powered feedback.

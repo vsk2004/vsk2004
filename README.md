@@ -28,7 +28,7 @@ I'm a passionate software developer interested in building practical, scalable a
 - MySQL
 
 **Tools**
-- Git, GitHub, Postman, VS Code, IntelliJ IDEA
+- Git, GitHub, Postman, VS Code
 
 ---
 

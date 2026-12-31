@@ -41,14 +41,8 @@ A platform connecting food donors with nearby NGOs to help reduce food waste and
 
 [View Repository](https://github.com/vsk2004/Annadaan)
 
-#### 2. Pocket Newspaper – Daily News and Learning Platform
-A web application that helps students stay updated with daily news and save useful articles for revision.
 
-**Tech Stack:** React.js, Spring Boot, MySQL
-
-[View Repository](https://github.com/vsk2004/Pocket-NewsPaper) 
-
-#### 3. AdaptIQ – AI-Powered Interview Preparation Platform
+#### 2. AdaptIQ – AI-Powered Interview Preparation Platform
 A group project designed to help candidates prepare for interviews through personalized practice and AI-powered feedback.
 
 **Tech Stack:** React.js, Spring Boot 3, Python FastAPI, MySQL  
@@ -56,12 +50,20 @@ A group project designed to help candidates prepare for interviews through perso
 
 [View Repository](https://github.com/srinivas-2805/AdaptIQ)
 
-#### 4. Campus Complaint Management System (CCMS)
+#### 3. Campus Complaint Management System (CCMS)
 A web-based project focused on managing and tracking campus complaints.
 
 **Tech Stack:** Java, Spring Boot, React.js, MySQL
 
 [View Repository](https://github.com/vsk2004/Campus-Complaint-Management-System)
+
+#### 4. Pocket Newspaper – Daily News and Learning Platform
+A web application that helps students stay updated with daily news and save useful articles for revision.
+
+**Tech Stack:** React.js, Spring Boot, MySQL
+
+[View Repository](https://github.com/vsk2004/Pocket-NewsPaper) 
+
 
 ---
 
